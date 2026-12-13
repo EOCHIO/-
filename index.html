@@ -6,10 +6,134 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Document</title>
   <link rel="stylesheet" href="style.css">
+  <script src="fg.js" defer></script>
 </head>
-
 <body>
-<h1>Hello, world!</h1>
+  <header>
+    <div class="logo">PATUZHNA<span>®</span></div>
+    <div class="status">● SYSTEM ONLINE</div>
+    <div class="search-section">
+      <div class="search-label">✦ FIND YOUR VIBE</div>
+
+      <div class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="searchInput" placeholder="Найти что-то красивое...">
+        <button id="searchBtn">Найти ↗</button>
+      </div>
+      <button class="cart-button" id="openCart">
+        🛒 Корзина
+        <span id="cartCount">0</span>
+      </button>
+
+      <p class="search-hint">Search what are you want!☀️</p>
+    </div>
+  </header>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div>
+        <span class="cart-subtitle">YOUR SUNSET SHOP</span>
+        <h2>Моя корзина 🛒</h2>
+      </div>
+      <button class="close-cart" id="closeCart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="empty-cart">Твоя корзина пока пуста 🌅</p>
+    </div>
+
+    <div class="cart-bottom">
+      <div class="total">
+        <span>Итого:</span>
+        <strong id="cartTotal">0 ₴</strong>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn">
+        Оформить заказ ↗
+      </button>
+    </div>
+  </aside>
+  <main>
+
+    <!-- CHECKOUT MODAL -->
+<div class="checkout-overlay" id="checkoutOverlay">
+  <div class="checkout-modal">
+
+    <div class="checkout-header">
+      <div>
+        <span class="cart-subtitle">PATUZHNA® CHECKOUT</span>
+        <h2>Оформление заказа ✦</h2>
+      </div>
+      <button class="close-checkout" id="closeCheckout">✕</button>
+    </div>
+
+    <form id="checkoutForm">
+
+      <label>Ваше имя</label>
+      <input type="text" name="name" placeholder="Введите имя" required>
+
+      <label>Номер телефона</label>
+      <input type="tel" name="phone" placeholder="+380..." required>
+
+      <label>Город</label>
+      <input type="text" name="city" placeholder="Ваш город" required>
+
+      <label>Адрес доставки</label>
+      <input type="text" name="address" placeholder="Улица, дом, квартира" required>
+
+      <div class="checkout-total">
+        <span>Итого к оплате:</span>
+        <strong id="checkoutTotal">0 ₴</strong>
+      </div>
+
+      <button type="submit" class="confirm-order">
+        Подтвердить заказ ↗
+      </button>
+
+    </form>
+
+  </div>
+</div>
+<input type="text" name="name" placeholder="Your name" required>
+
+<input type="text" name="address" placeholder="Your address" required>
+
+<input type="text" name="post_number" placeholder="Post number" required>
+
+    </form>
+
+  </div>
+</div>
+
+    <div class="hero-decoration">01 / 2026</div>
+    </section>
+
+    <section class="catalog" id="products-section">
+      <div class="catalog-header">
+        <div>
+          <div class="hero-small">CURATED COLLECTION</div>
+          <h2>OUR PRODUCTS<span>_</span></h2>
+        </div>
+        <div class="count">/// COLLECTION 001</div>
+      </div>
+      <ul id="products"></ul>
+
+  </main>
+
+  <footer>
+    <span>PATUZHNA®</span>
+    <p>DESIGNED FOR THE FUTURE © 2026</p>
+  </footer>
+
+  
+
+
+
+</body>
+
+</html>
+
 </body>
 
 </html>
